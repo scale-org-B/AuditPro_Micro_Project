@@ -1,0 +1,6 @@
+-- Optional starter admin user
+-- BCrypt for password: admin123
+-- Insert only after first schema creation if needed.
+-- Example (remove comments and adjust if required):
+-- INSERT INTO users (id, username, email, password, role, active, first_login, created_at, updated_at)
+-- VALUES (1, 'admin', 'admin@example.com', '$2a$10$DowJonesIndexExampleHashReplaceThisValue1234567890', 'ADMIN', true, false, NOW(), NOW());
